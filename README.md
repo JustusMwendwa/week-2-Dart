@@ -36,19 +36,23 @@ It demonstrates the use of **standard functions**, **anonymous functions**, **hi
 
 ---
 
+---
+
+## 📂 Project Structure
+shopping_cart.dart # Main program file
+
 ## 🛠️ How to Run
 
 1. Make sure Dart SDK is installed on your machine.  
 2. Navigate to the project directory in your terminal.  
 3. Run the program:
-
 ```bash
 dart run shopping_cart.dart
 
 
 
 
- Author
+##  Author
 Justus Mwendwa
 justusmwendwa022@gmail.com
 
